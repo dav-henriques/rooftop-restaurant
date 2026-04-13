@@ -1,0 +1,212 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 300vh;
+}
+
+header{
+    height: 100px;
+    text-align: center;
+    background-color: white;
+    position: sticky;
+    top: 0;
+    font-family: "Roboto", sans-serif;
+    font-size: 13px;
+    z-index: 99;
+}
+
+header li{
+    list-style: none;
+    display: inline-block;
+    width: 3.8%;
+    font-weight: 500;
+}
+
+ul{
+    padding: 0;
+    font-weight: 400;
+    text-transform: uppercase;
+    font: 13px;
+    padding: 8px;
+    letter-spacing: 2px;
+}
+
+#logo{
+    width: 25%;
+    vertical-align: middle;
+    padding: 0px;
+}
+
+#logo img{
+    width: 66.81px;
+    height: 79.38px;
+}
+
+#section01{
+    height: 78vh;
+    background-image: url(img/unnamed.webp);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#section01 h1{
+    font-family: "Playfair Display", serif;
+    letter-spacing: 10px;
+    font-weight: 200;
+    font-size: 72px;
+    position: absolute;
+    top: 385px;
+    left: 755px;
+    color: white;
+    z-index: 1;
+}
+
+#section01 p{
+    color: white;
+    font-family: "Roboto", serif;
+    text-transform: uppercase;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.7;
+    position: absolute;
+    left: 832px;
+    top: 528px;
+}
+
+#bookateble{
+    position: fixed;
+    right: 0;
+    top: 412px;
+}
+
+#viewmenu{
+    position: fixed;
+    left: 0;
+    top: 412px;
+}
+
+#linha{
+    width: 445px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border: 0;
+    border-top: 1px solid rgba(156, 156, 156, 0.74);
+    position: absolute;
+    top: 487px;
+    left: 732px;
+}
+
+#section02{
+    width: 400px;
+    margin-right: 4%;
+    height: 1000px;
+    position: absolute;
+    left: 400px;
+}
+
+#section02 h1{
+    margin-bottom: 20px;
+    margin-top: 50%;
+    font-size: 48px;
+    line-height: 1.5;
+    letter-spacing: 7.2px;
+    text-transform: uppercase;
+    font-family: serif;
+    font-weight: 400;
+    position: absolute;
+    top: 145px;
+}
+
+#section02 p{
+    text-align: center;
+    font-family: sans-serif;
+    font-size: 17px;
+    color: grey;
+    margin-right: 10%;
+    text-align: left;
+    position: absolute;
+    top: 590px;
+
+}
+
+#alinhar{
+    margin: auto;
+    width: 65vw;
+    display: flex;
+}
+
+#section03{
+    margin-top: 0;
+    background-color: #FAF5F0;
+    height: 1200px;
+    width: 630px;
+    position: absolute;
+    left: 875px;
+    margin: auto;
+    vertical-align: middle;
+}
+
+#section03 h3{
+    text-transform: uppercase;
+    text-align: center;
+    font-size: 21px;
+    font-weight: 50;
+    font-family: 'Playfair Display';
+    font-style: italic;
+    margin: auto;
+    margin-bottom: 70px;
+    margin-top: 130px;
+}
+
+#section03 h4{
+    text-align: center;
+    font-size: 15px;
+    font-family: sans-serif;
+    text-align: center;
+    vertical-align: middle;
+    margin-bottom: 20px;
+}
+
+#section03 p{
+    color: grey;
+    text-align: center;
+    vertical-align: middle;
+    font-family: "Roboto", serif;
+    margin-bottom: 20px;
+}
+
+#butao{
+    position: absolute;
+    top: 760px;
+    background-color: #AD9966;
+    width: 197px;
+    height: 50px;
+    text-align: center;
+    transition: 0.5s;
+    border: #ffffff 1px solid;
+    font-family: "Roboto", serif;
+}
+
+#butao a
+{
+    color: white;
+    text-decoration: none;
+    padding-top: 15px;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    height: 50px;
+}
+
+#butao:hover
+{
+    background-color: white;
+    border: #AD9966 1px solid;
+    a{
+        color: #AD9966 ;
+    }
+}
